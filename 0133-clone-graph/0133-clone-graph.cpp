@@ -22,22 +22,21 @@ public:
 class Solution {
 public:
 Node* dfs(Node* original,unordered_map<Node*,Node*>&vis){
-    
+
     if(vis.count(original)) return vis[original];
 
-    Node* clone =new Node(original->val);
+    Node* clone=new Node(original->val);
     vis[original]=clone;
 
     for(auto& neigh:original->neighbors){
         Node* cloneNeigh=dfs(neigh,vis);
         clone->neighbors.push_back(cloneNeigh);
     }
-   return clone;
+    return clone;
 }
     Node* cloneGraph(Node* node) {
-
         if(node==NULL) return node;
         unordered_map<Node*,Node*>vis;
-       return dfs(node,vis);
+        return dfs(node,vis);
     }
 };
