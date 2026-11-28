@@ -1,19 +1,19 @@
 class Solution {
 public:
 int dp[101][101];
-int solve(int m,int n){
-    if(m<0 || n<0) return 0;
-    if(m==0 && n==0) return 1;
-    if(dp[m][n]!=-1) return dp[m][n];
-
-    int up=solve(m-1,n);
-    int left=solve(m,n-1);
-
-    return dp[m][n]= up+left;
+int dfs(int i,int j,vector<vector<int>>&grid){
+    if(i==0 && j==0) return 1;
+    if(i<0 ||j<0) return 0;
+    if(dp[i][j]!=-1) return dp[i][j];
     
+    int left=dfs(i,j-1,grid);
+    int up=dfs(i-1,j,grid);
+
+    return dp[i][j]=left+up;
 }
-    int uniquePaths(int m, int n) {
+    int uniquePaths(int n, int m) {
+        vector<vector<int>>grid(n,vector<int>(m,0));
         memset(dp,-1,sizeof(dp));
-        return solve(m-1,n-1);
+        return dfs(n-1,m-1,grid);
     }
 };
