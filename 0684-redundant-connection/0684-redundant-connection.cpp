@@ -1,13 +1,13 @@
 class Solution {
 public:
-vector<int>parent,rank;
+vector<int>rank,parent;
 void disjoint(int n){
-    parent.resize(n);
-    rank.resize(n,0);
-    
-    for(int i=0;i<n;++i){
-        parent[i]=i;
-    }
+rank.resize(n+1);
+parent.resize(n+1);
+
+for(int i=1;i<n;++i){
+    parent[i]=i;
+}
 }
 
 int findpar(int node){
@@ -18,13 +18,13 @@ int findpar(int node){
 }
 
 void RankUnion(int u,int v){
-    int ul_u=findpar(u);
-    int ul_v=findpar(v);
+    int ul_u=parent[u];
+    int ul_v=parent[v];
 
     if(ul_u==ul_v){
         return;
     }
-    if(rank[ul_u]>rank[ul_v]){
+    if (rank[ul_u]>rank[ul_v]){
         parent[ul_v]=ul_u;
     }
     else if(rank[ul_v]>rank[ul_u]){
@@ -37,17 +37,19 @@ void RankUnion(int u,int v){
 }
     vector<int> findRedundantConnection(vector<vector<int>>& edges) {
         int n=edges.size();
-        disjoint(n+1);
+        vector<int>ans;
+        disjoint(n);
 
         for(auto& e:edges){
             int u=e[0];
             int v=e[1];
-
+            
             if(findpar(u)==findpar(v)){
-                return e;
+                ans.push_back(u);
+                ans.push_back(v);
             }
-            RankUnion(u,v);
+            else RankUnion(u,v);
         }
-        return {};
+        return ans;
     }
 };
