@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/kazitsu11/DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/kazitsu11/DSA/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/kazitsu11/DSA/tree/master/0743-network-delay-time) |
+| [0785-is-graph-bipartite](https://github.com/kazitsu11/DSA/tree/master/0785-is-graph-bipartite) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/kazitsu11/DSA/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/kazitsu11/DSA/tree/master/1254-number-of-closed-islands) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/kazitsu11/DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/kazitsu11/DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/kazitsu11/DSA/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/kazitsu11/DSA/tree/master/0743-network-delay-time) |
+| [0785-is-graph-bipartite](https://github.com/kazitsu11/DSA/tree/master/0785-is-graph-bipartite) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/kazitsu11/DSA/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0994-rotting-oranges](https://github.com/kazitsu11/DSA/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/kazitsu11/DSA/tree/master/1254-number-of-closed-islands) |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/kazitsu11/DSA/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/kazitsu11/DSA/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/kazitsu11/DSA/tree/master/0695-max-area-of-island) |
+| [0785-is-graph-bipartite](https://github.com/kazitsu11/DSA/tree/master/0785-is-graph-bipartite) |
 | [1254-number-of-closed-islands](https://github.com/kazitsu11/DSA/tree/master/1254-number-of-closed-islands) |
 | [1584-min-cost-to-connect-all-points](https://github.com/kazitsu11/DSA/tree/master/1584-min-cost-to-connect-all-points) |
 | [1971-find-if-path-exists-in-graph](https://github.com/kazitsu11/DSA/tree/master/1971-find-if-path-exists-in-graph) |
@@ -102,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/kazitsu11/DSA/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/kazitsu11/DSA/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/kazitsu11/DSA/tree/master/0743-network-delay-time) |
+| [0785-is-graph-bipartite](https://github.com/kazitsu11/DSA/tree/master/0785-is-graph-bipartite) |
 | [0997-find-the-town-judge](https://github.com/kazitsu11/DSA/tree/master/0997-find-the-town-judge) |
 | [1584-min-cost-to-connect-all-points](https://github.com/kazitsu11/DSA/tree/master/1584-min-cost-to-connect-all-points) |
 | [1971-find-if-path-exists-in-graph](https://github.com/kazitsu11/DSA/tree/master/1971-find-if-path-exists-in-graph) |
@@ -1226,4 +1230,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/kazitsu11/DSA/tree/master/0207-course-schedule) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/kazitsu11/DSA/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/kazitsu11/DSA/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
