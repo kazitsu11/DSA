@@ -1,28 +1,27 @@
 class Solution {
 public:
     int eraseOverlapIntervals(vector<vector<int>>& intervals) {
-        sort(intervals.begin(),intervals.end(),[](vector<int>&a,vector<int>&b){
-            return a[1]<b[1];
+        sort(intervals.begin(),intervals.end(),[](auto& a,auto& b){
+           return a[1]<b[1];
         });
-
         int n=intervals.size();
+
+        int currstart=intervals[0][0];
+        int currend=intervals[0][1];
         int count=0;
 
-        int currStart=intervals[0][0];
-        int currEnd=intervals[0][1];
-
         for(int i=1;i<n;++i){
-            int nextStart=intervals[i][0];
-            int nextEnd=intervals[i][1];
+            int nextstart=intervals[i][0];
+            int nextend=intervals[i][1];
 
-            if(currEnd>nextStart){
-             count++;
+            if(currend>nextstart){
+              count++;
             }
             else{
-            currEnd=nextEnd;
-            currStart=nextStart;
+                currstart=nextstart;
+                currend=nextend;
             }
         }
-      return count;
+        return count;
     }
 };
